@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+
+# Scraper output
+*.csv
+scraped_news.csv
+
+# Temporary samples
+*.html
